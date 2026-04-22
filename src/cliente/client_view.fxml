@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.GridPane?>
+
+<GridPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="cliente.ClientController"
+          hgap="10" vgap="10">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <Label text="Nombre:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="tfName" promptText="Nombre" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Label text="Fecha:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextField fx:id="tfDate" promptText="Fecha (ej: 2026-05-01)" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <Label text="Hora:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <TextField fx:id="tfTime" promptText="Hora (ej: 20:00)" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <Label text="Personas:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <TextField fx:id="tfPeople" promptText="Personas (ej: 2)" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    <Button text="Hacer reserva" fx:id="btnReserve" onAction="#handleReserve" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+    <TextArea fx:id="taLog" editable="false" wrapText="true" GridPane.rowIndex="5" GridPane.columnIndex="0" GridPane.columnSpan="2" prefRowCount="8"/>
+
+</GridPane>
+
